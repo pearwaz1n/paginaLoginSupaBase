@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Supabasefinance</title>
+    <script src="https://cdn.tailwindcss.com"></script> 
+    <!-- Sweet alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css">
+</head>
+<body class="bg-blue-200 min-h-screen flex items-center justify-center">
+    <nav class="bg-blue-600 w-full py-4 shadow-lg fixed top-0">
+        <div class="container mx-auto flex items-center justify-between px-4">
+            <img src="./images/logo.png" alt="SupaLogo" class="h-20"/>
+        </div>
+    </nav>
+    <div class="bg-white p-8 rounded-lg shadow-lg w-full max-w-sm mt-20">
+        <img src="images/login.svg" alt="Imagem de login" class="h-32 mx-auto mb-4"/>
+        <h1 class="text-2xl font-bold text-center text-green-800 mb-6">Faça o seu login</h1>
+        <form id="formLogin" class="space-y-4">
+            <input id="email" type="email" placeholder="Informe seu email"
+            title="Digite seu email no sistema"
+            class="border border-gray-300 p-3 w-full rounded focus:outline-none focus:ring-2 focus:ring-blue-400"/>
+            <input id="password" type="password" placeholder="Informe sua senha"
+            title="Digite sua senha no sistema"
+            class="border border-gray-300 p-3 w-full rounded focus:outline-none focus:ring-2 focus:ring-blue-400"/>
+            <button id="loginBtn" class="bg-blue-600 text-white py-3 w-full rounded hover:bg-blue-700 transition font-semibold" type="submit">Entrar</button>
+        </form>
+        <a href="novoUsuario.html" class="block text-center mt-4 text-sm text-blue-600 hover:underline">Criar novo usuário</a>
+    </div>
+</body>
+<script src="js/modules/auth.js" type="module"></script>
+<script src="js/mainLogin.js" type="module"></script>
+</html>

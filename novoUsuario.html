@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Supabasefinance</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src ="https://cdn.tailwindcss.com"></script> 
+    <!-- Sweet alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css">
+</head>
+<body class="bg-blue-200 min-h-screen flex flex-col items-center justify-center">
+    <nav class="bg-blue-600 w-full py-4 shadow-lg fixed top-0">
+        <div class="container mx-auto flex items-center justify-between px-4">
+         <img src="./images/logo.png" alt="SupaLogo" class="h-20"/>
+        </nav>
+    <div class="bg-white p-6 rounded shadow w-100">
+        <img src="images/cadastro.svg" alt="Imagem de login" class="h-32"/>
+        <h1 class="text-xl mb-4 text-green-800 justify-center">faça o seu cadastro!</h1>
+        <input id="email" type="email" placeholder="informe seu email"
+        tittle="digite seu email no sistema"
+        class="border p-2 w-full mb-2"/>
+        <input id="nome" type="nome" placeholder="informe seu nome"
+        tittle="digite seu nome no sistema"
+        class="border p-2 w-full mb-2"/>
+        <input id="password" type="password" placeholder="informe sua senha"
+        title="digite sua senha no sistema"
+        class="border p-2 w-full mb-4"/>
+        <button id="loginBtn" class="bg-blue-500 text-white p-2 w-full rounded hover:bg-blue-600 transition">cadastrar</button>
+        <a href="index.html" class="block text-center mt-2 text-sm text-blue-600">Logar</a>
+        
+    </div>
+<script src="./js/ui/auth.js"></script>
+</body>
+</html>

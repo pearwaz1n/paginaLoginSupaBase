@@ -1,0 +1,3 @@
+//configuracoes do SupaBase 
+export const SUPABASE_URL = "https://szamhopgbedezcfoetah.supabase.co"
+export const API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN6YW1ob3BnYmVkZXpjZm9ldGFoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk4NDA0ODMsImV4cCI6MjA3NTQxNjQ4M30.Y_AuZyBTLDighxKVf6Bc0wOM6YkGvtWRW-Y9HiM47jw"
